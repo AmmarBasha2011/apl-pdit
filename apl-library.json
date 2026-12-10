@@ -3,7 +3,7 @@
  "package": "pdit",
  "version": "1.0.0",
  "title": "مكتبة pdit للغة APL",
- "description": "مكتبة pdit للغة APL. كلمات عربية للغة APL تلف حزمة pdit.",
+ "description": "محرّر بايثون تفاعلي بنتائج فورية بأسماء عربية: الخادم والجلسات والتصدير.",
  "entry": "pdit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
